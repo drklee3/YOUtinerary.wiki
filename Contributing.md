@@ -24,7 +24,7 @@ Steps to follow when adding a feature:
 
    If you are already in another feature branch, change to the master branch with `git checkout master` before running the command above, or add `master` after it.  Example: `git checkout -b username/feature master`
 
-3. Update, add, and commit changes.  Be sure to follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for the commit message.  Some examples of scopes are `web` and `api`.
+3. Update, add, and commit changes.  Be sure to follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for the commit message.  Some examples of scopes are `web` and `api`.  It is a good idea to run tests locally to ensure they pass before adding and committing files.  More examples of commit messages can be found in the [commit history](https://github.com/drklee3/YOUtinerary/commits/master).
 
    ```bash
    git status
