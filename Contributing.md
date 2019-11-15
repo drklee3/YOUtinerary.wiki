@@ -14,7 +14,7 @@ Steps to follow when adding a feature:
 
    **Note:** If you already cloned the repository, make sure you keep `master` up to date with `git pull` on master before making a feature branch.
 
-2. Make a new branch off **master**.  Do **not** make the new branch off another feature branch.
+2. Make a new branch off **master**.  Do **not** make the new branch off another feature branch.  Group members also do not need to fork this repository, make a branch on this repository as you are added as a contributor and have write access.
     
    ```bash
    git checkout -b username/feature
