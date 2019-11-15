@@ -1,0 +1,47 @@
+We follow the [git feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).  This means individual contributors work on their specific features on separate branches as to keep the main codebase on `master` undisturbed.
+
+Steps to follow when adding a feature:
+
+1. Clone this repository and cd into the directory
+
+   ```bash
+   git clone git@github.com:drklee3/YOUtinerary.git
+   # or with HTTPS
+   git clone https://github.com/drklee3/YOUtinerary.git
+
+   cd YOUtinerary
+   ```
+
+   **Note:** If you already cloned the repository, make sure you keep `master` up to date with `git pull` on master before making a feature branch.
+
+2. Make a new branch off **master**.  Do **not** make the new branch off another feature branch.
+    
+   ```bash
+   git checkout -b username/feature
+   # example
+   git checkout -b drklee3/docs-add-contributing-guide
+   ```
+
+   If you are already in another feature branch, change to the master branch with `git checkout master` before running the command above, or add `master` after it.  Example: `git checkout -b username/feature master`
+
+3. Update, add, and commit changes.  Be sure to follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for the commit message.  Some examples of scopes are `web` and `api`.
+
+   ```bash
+   git status
+   git add <some file>
+   git commit -m "commit message"
+
+   # example
+   git add README.md
+   git commit -m "docs: Add contributing guide"
+   ```
+
+4. Push your changes to the repository
+
+   ```bash
+    git push -u origin branch-name
+    # example
+    git push -u origin drklee3/docs-add-contributing-guide
+    ```
+
+5. Make a [pull request](https://github.com/drklee3/YOUtinerary/pulls) on GitHub
