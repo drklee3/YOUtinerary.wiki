@@ -26,7 +26,7 @@ Steps to follow when adding a feature:
 
    If you are already in another feature branch, change to the master branch with `git checkout master` before running the command above, or add `master` after it.  Example: `git checkout -b username/feature master`
 
-   You should also try to keep your feature branch up to date with master as to not have to run into too many merge conflicts later on.  To update your branch with master, follow the steps below
+   You should also try to keep your feature branch up to date with master as you are making changes to not have to run into too many merge conflicts all at once later on.  To update your branch with master, follow the steps below
 
    ```bash
    # switch to master
