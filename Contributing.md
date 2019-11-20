@@ -60,3 +60,5 @@ Steps to follow when adding a feature:
     ```
 
 5. Make a [pull request](https://github.com/drklee3/YOUtinerary/pulls) on GitHub.  Be sure your changes are up to date with master (or at least not too outdated that there would be a lot of merge conflicts).  You can update your branch automatically on the GitHub pull request if there are no merge conflicts, or merge in master via command line as listed above in step 2.  
+
+   **Note**: Set the pull request assignee as who you want to review your pull request.  The reviewer should assign it back to you if there are pending tasks (e.g. revisions) for you to complete before it is ready.  After revisions, assign it back to the reviewer for them to know it is ready to be reviewed again.
