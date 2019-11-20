@@ -1,4 +1,4 @@
-We follow the [git feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).  This means individual contributors work on their specific features on separate branches as to keep the main codebase on `master` undisturbed.
+We follow the [**git feature branch workflow**](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).  This means individual contributors work on their specific features on separate branches as to keep the main codebase on `master` undisturbed.
 
 Steps to follow when adding a feature:
 
@@ -14,7 +14,9 @@ Steps to follow when adding a feature:
 
    **Note:** If you already cloned the repository, make sure you keep `master` up to date with `git pull` on master before making a feature branch.
 
-2. Make a new branch off **master**.  Do **not** make the new branch off another feature branch.  Group members also do not need to fork this repository, make a branch on this repository as you are added as a contributor and have write access.
+2. Make a new branch off **master**.  Do **not** make the new branch off another feature branch as they should be independent.  Group members also do not need to fork this repository, make a branch on this repository as you are added as a contributor and have write access.  Feature branches should have clear and concise names.
+
+   **Note**: You should make new branches for every individual "feature" to keep features branches small and localized.  This means if you want to work on something unrelated to or independent from your current feature branch, commit your work and create a new branch.
     
    ```bash
    git checkout -b username/feature
