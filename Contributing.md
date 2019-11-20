@@ -26,6 +26,19 @@ Steps to follow when adding a feature:
 
    If you are already in another feature branch, change to the master branch with `git checkout master` before running the command above, or add `master` after it.  Example: `git checkout -b username/feature master`
 
+   You should also try to keep your feature branch up to date with master as to not have to run into too many merge conflicts later on.  To update your branch with master, follow the steps below
+
+   ```bash
+   # switch to master
+   git checkout master
+   # fetch remote changes and merge into working master
+   git pull
+   # switch back to your feature branch   
+   git checkout username/feature
+   # merge in changes from master
+   git merge master
+   ```
+
 3. Update, add, and commit changes.  Be sure to follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for the commit message.  Some examples of scopes are `web` and `api`.  You should run tests locally to ensure they pass before adding and committing files.  More examples of commit messages can be found in the [commit history](https://github.com/drklee3/YOUtinerary/commits/master).
 
    ```bash
@@ -46,4 +59,4 @@ Steps to follow when adding a feature:
     git push -u origin drklee3/docs-add-contributing-guide
     ```
 
-5. Make a [pull request](https://github.com/drklee3/YOUtinerary/pulls) on GitHub
+5. Make a [pull request](https://github.com/drklee3/YOUtinerary/pulls) on GitHub.  Be sure your changes are up to date with master (or at least not too outdated that there would be a lot of merge conflicts).  You can update your branch automatically on the GitHub pull request if there are no merge conflicts, or merge in master via command line as listed above in step 2.  
