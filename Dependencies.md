@@ -1,5 +1,3 @@
-## Dependencies
-
 [Node.js] and [Yarn].
 
 [NVM] is recommended (but not required) to manage different Node.js versions
@@ -41,3 +39,8 @@ brew install node yarn
 
 Enable the [Windows Subsystem for Linux][WSL], install Ubuntu (or your preferred
 distro), then follow the steps listed above.
+
+[node.js]: https://nodejs.org/en/
+[nvm]: https://github.com/nvm-sh/nvm
+[wsl]: https://docs.microsoft.com/en-us/windows/wsl/install-win10
+[yarn]: https://yarnpkg.com/lang/en/
