@@ -2,6 +2,8 @@ Various tools are used to assist with development.
 
 ## Libraries
 
+### TypeScript
+
 ### Yarn
 
 ### Jest
