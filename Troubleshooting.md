@@ -5,3 +5,4 @@ Common errors:
 ```
 
 https://github.com/yarnpkg/yarn/issues/2821
+https://yarnpkg.com/lang/en/docs/install/#debian-stable
