@@ -16,6 +16,8 @@ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/source
 sudo apt-get update && sudo apt-get install nodejs yarn
 ```
 
+**Note:** Using Ubuntu 17.04+ and having issues with a `There are no scenarios` error?  Check the [troubleshooting](https://github.com/drklee3/YOUtinerary/wiki/Troubleshooting) page.
+
 ### Arch Linux
 
 ```bash
