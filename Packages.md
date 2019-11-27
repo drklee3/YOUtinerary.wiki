@@ -1,7 +1,9 @@
 Detailed information within each package 
 
 ## API
-# How to Understand API Requests
+
+#### How to Understand API Requests
+
 Written by Zach Wong
 
 ### API Requests 
