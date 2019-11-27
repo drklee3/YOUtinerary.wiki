@@ -54,6 +54,6 @@ component overview
 
 ## API
 
-more detailed about inner workings of API -> Packages#API page
+[More detailed about inner workings of API](https://github.com/drklee3/YOUtinerary/wiki/Packages#api)
 
 ## Web
