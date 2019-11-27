@@ -13,5 +13,17 @@ The API is deployed with Docker.  You will obviously need to have [Docker](https
 3. Run the image
 
    ```bash
-   docker run -e interface=0.0.0.0 -e GOOGLE_API_KEY=key_here -p 80:3000 --expose 3000 [image id]
+   docker run -e interface=0.0.0.0 \
+              -e GOOGLE_API_KEY=key_here \
+              -p 80:3000 \
+              --expose 3000 \
+              [image id]
    ```
+
+   Parameter explanation: 
+
+   * `-e` Environment variables
+     * `interface=0.0.0.0` Listen on all interfaces (127.0.0.1, the loopback address, only listens to internal connections)
+   * `-p` Publish ports (external:internal)
+     * `80:3000` Connecting to port 80 on the **machine** connects to port 3000 in the **container**
+   * `--expose` Allows external access to port
