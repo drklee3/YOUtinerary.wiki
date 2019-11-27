@@ -4,7 +4,7 @@ Detailed information within each package
 # How to Understand API Requests
 Written by Zach Wong
 
-## API Requests 
+### API Requests 
 For this project, we used [Google Map's Places API](https://developers.google.com/places/web-service/intro) to obtain info on a location's **name**, **address**, **photos**, and etc.
 
 Specifically, we used Find Place API request, and we begun to "build" the API request using the following URL
@@ -17,7 +17,7 @@ https://maps.googleapis.com/maps/api/place/findplacefromtext/output?parameters
 
 Once we have filled in all the parameters of our request url, the API will return us a **json** object which we then parse (the variables) to get our desired information. (An example of the object shown later)
 
-### Explaining the searchLocation function
+#### Explaining the searchLocation function
 Using the **FindPlaceRequest** library, we're (Derrick) able to efficiently put together our request by saving the things we want to search for inside specific fields. 
 
 So, instead of manually having to concatenate parts of an entire request URL, we save the each parameter inside each variable, like **opening_hours**, **rating**, **name**, etc. An example of a messy url is:
@@ -55,7 +55,7 @@ return MapsClient.findPlace(request).asPromise();
 
 At this point, we have officially received something from the API! Yay!
 
-## How to View the JSON Output from the API Request
+### How to View the JSON Output from the API Request
 1. In terminal, go to the folder containing the YOUtinerary project, and go to packages>api
 2. Here, we run
 ```
@@ -91,7 +91,7 @@ The rest is concatenated.
 
 In order to understand what this JSON "ball" means, you can go to the bottom of the [documentation for Find Place Responses](https://developers.google.com/places/web-service/search).
 
-## Structure of the JSON object
+### Structure of the JSON object
 The JSON object that is returned to us can have multiple items in "candidates." And in order to make sure your search result is in the JSON object, we have loop/parse the result to check to see if what we are searching is inside the JSON object. 
 
 - Candidates are saved as arrays of objects (that contain all the fields that we requested)
@@ -109,9 +109,6 @@ Now we're done.
 1. [Video: Google Places Auto-Complete API](https://youtu.be/rJOkoAmC5GY?t=952)
 2. [Video: Intro to Google Places API](https://www.youtube.com/watch?v=5oG2Q2GMOBE&fbclid=IwAR2GIyDnuWAzDSL7SQ-D2Lxpldv5Y0DV8IsW5xl_EhR4SdkH9nhkSbS5qLk)
 3. [Github I referenced a lot](https://github.com/davefaliskie/travel_budget/blob/episode_25/lib/views/new_trips/location_view.dart)
-
-
-
 
 
 ## Web
