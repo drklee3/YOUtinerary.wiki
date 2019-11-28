@@ -9,4 +9,5 @@ To get started developing on YOUtinerary, follow the wiki pages below. (WIP)
 To learn more about YOUtinerary, the following wiki pages provide high level descriptions and motivations for the technology stack and information about other technology used. 
 
 * [Development Tools](https://github.com/drklee3/YOUtinerary/wiki/Development-Tools)
-* Deployment / Infrastructure
+* [Deployment](https://github.com/drklee3/YOUtinerary/wiki/Deployment)
+* Infrastructure
