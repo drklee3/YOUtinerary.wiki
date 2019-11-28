@@ -1,4 +1,4 @@
-Detailed information within each package 
+YOUtinerary is in a monorepo style with multiple packages.  Detailed information about each package is listed below.
 
 ## API
 
