@@ -1,4 +1,4 @@
-To get started developing on YOUtinerary, follow the wiki pages below. (WIP)
+To get started developing on or to run YOUtinerary, follow the wiki pages below.
 
 1. [Install dependencies](https://github.com/drklee3/YOUtinerary/wiki/Dependencies)
 2. [Installation](https://github.com/drklee3/YOUtinerary/wiki/Installation)
