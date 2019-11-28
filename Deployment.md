@@ -17,6 +17,7 @@ The API is deployed with Docker.  You will obviously need to have [Docker](https
               -e GOOGLE_API_KEY=key_here \
               -p 80:3000 \
               --expose 3000 \
+              -d \
               [image id]
    ```
 
@@ -27,3 +28,4 @@ The API is deployed with Docker.  You will obviously need to have [Docker](https
    * `-p` Publish ports (external:internal)
      * `80:3000` Connecting to port 80 on the **machine** connects to port 3000 in the **container**
    * `--expose` Allows external access to port
+   * `-d` Run in detached mode (in the background)
