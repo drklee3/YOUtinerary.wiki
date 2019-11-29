@@ -14,4 +14,4 @@ To learn more about YOUtinerary, the following wiki pages provide high level des
 * [Technologies and Libraries](https://github.com/drklee3/YOUtinerary/wiki/Technologies-and-Libraries)
 * [Development Tools](https://github.com/drklee3/YOUtinerary/wiki/Development-Tools)
 * [Deployment](https://github.com/drklee3/YOUtinerary/wiki/Deployment)
-* Infrastructure
+* [Infrastructure](https://github.com/drklee3/YOUtinerary/wiki/Infrastructure)
