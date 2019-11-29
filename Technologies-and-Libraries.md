@@ -21,3 +21,11 @@ Gatsby provides an easier way to set up a React application and reduces the amou
 A JavaScript UI library which splits parts of the UI into components.  Logic is written in JavaScript (or TypeScript in this case) alongside [JSX](https://reactjs.org/docs/introducing-jsx.html) which allows for data to be passed around easily.  
 
 **Motivation:** There are a number of other UI libraries like [Vue.js](https://vuejs.org/), [Angular](https://angular.io/), and [Svelte](https://svelte.dev/).  React is more JavaScript focused and more intuitive (imo).  Also have more experience in React compared to other libraries.
+
+### [Ant Design](https://ant.design/)
+
+A design system with a React UI library for various UI components.  Provides both style elements and functional aspects such as buttons, cards, and a column system.
+
+### [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript/tutorial)
+
+Provides the frontend map interface via [google-map-react](https://github.com/google-map-react/google-map-react).
