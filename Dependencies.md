@@ -22,9 +22,6 @@ sudo apt-get update && sudo apt-get install nodejs yarn
 
 ```bash
 sudo pacman -Syu nodejs yarn
-
-# Or with Yay
-yay nodejs yarn
 ```
 
 ### MacOS
