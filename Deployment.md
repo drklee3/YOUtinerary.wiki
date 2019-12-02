@@ -29,3 +29,7 @@ The API is deployed with Docker.  You will obviously need to have [Docker](https
      * `80:3000` Connecting to port 80 on the **machine** connects to port 3000 in the **container**
    * `--expose` Allows external access to port
    * `-d` Run in detached mode (in the background)
+
+## Web
+
+Web package is automatically deployed via Netlify.  More details [here](https://github.com/drklee3/YOUtinerary/wiki/Infrastructure#netlify).
