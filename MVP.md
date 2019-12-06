@@ -1,3 +1,5 @@
+Our Minimum Viable Product (MVP) is listed below.
+
 ## Scheduler
 
 1. The user should be able to see a list of events, places, or businesses (MVP)
