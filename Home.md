@@ -15,6 +15,7 @@ To learn more about YOUtinerary, the following wiki pages provide high level
 descriptions and motivations for the technology stack and information about
 other technology used.
 
+-   [MVP](https://github.com/drklee3/YOUtinerary/wiki/MVP)
 -   [Project Structure](https://github.com/drklee3/YOUtinerary/wiki/Structure)
 -   [Packages](https://github.com/drklee3/YOUtinerary/wiki/Packages)
 -   [Technologies and Libraries](https://github.com/drklee3/YOUtinerary/wiki/Technologies-and-Libraries)
